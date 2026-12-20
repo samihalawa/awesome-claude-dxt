@@ -245,6 +245,7 @@
 - [anaisbetts/mcp-installer](https://github.com/anaisbetts/mcp-installer) - This server is a server that installs other MCP servers for you.
 - [MCP Team/servers](https://github.com/modelcontextprotocol/servers) - This MCP server exercises all the features of the MCP protocol. It is a test server for builders of MCP clients.
 - [integration-app/mcp-server](https://github.com/integration-app/mcp-server) - This is an implementation of the [Model Context Protocol (MCP) server](https://modelcontextprotocol.org/) that exposes tools powered by [Integration App](https://integration.app).
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 🧠 Knowledge Base
 
